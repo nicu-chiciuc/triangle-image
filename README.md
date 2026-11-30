@@ -47,6 +47,6 @@ Pushes to `master` update https://triangle-image.pfp.workers.dev.
 Pull requests deploy a `triangle-image-pr-<number>` Worker, which is deleted when
 the pull request closes. Production is retained when removing stack resources.
 
-Alchemy stores stack state in the `nicu` Convex team. The workflow uses the
-`CONVEX_ACCESS_TOKEN`, `CLOUDFLARE_API_TOKEN`, and `CLOUDFLARE_ACCOUNT_ID` repository
-secrets. Workers Builds is disabled. Production deploys run in GitHub Actions.
+Alchemy stores stack state in the Cloudflare account's state store. The workflow uses
+the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. Workers
+Builds is disabled. Production deploys run in GitHub Actions.
